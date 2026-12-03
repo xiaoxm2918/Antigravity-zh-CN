@@ -1,0 +1,340 @@
+{
+  "dist/menu.js": [
+    [
+      "label: 'New Window'",
+      "label: '新建窗口'"
+    ],
+    [
+      "label: 'Docs'",
+      "label: '官方文档'"
+    ],
+    [
+      "label: 'Zoom In'",
+      "label: '放大'"
+    ],
+    [
+      "label: 'Connect to WSL'",
+      "label: '连接到 WSL'"
+    ],
+    [
+      "label: 'Reopen Locally'",
+      "label: '在本机重新打开'"
+    ],
+    [
+      "label: item.label || 'Actual Size'",
+      "label: '实际大小'"
+    ],
+    [
+      "label: item.label || 'Zoom In'",
+      "label: '放大'"
+    ],
+    [
+      "label: item.label || 'Zoom Out'",
+      "label: '缩小'"
+    ]
+  ],
+  "dist/tray.js": [
+    [
+      "(count > 0 ? `${count}` : 'No') +\n                    ' agent' +\n                    (count === 1 ? '' : 's') +\n                    ' running'",
+      "count > 0 ? `${count} 个智能体正在运行` : '没有正在运行的智能体'"
+    ]
+  ],
+  "dist/main.js": [
+    [
+      "label: 'New Window'",
+      "label: '新建窗口'"
+    ],
+    [
+      "label: 'No agents running'",
+      "label: '没有正在运行的智能体'"
+    ],
+    [
+      "label: 'Quit'",
+      "label: '退出'"
+    ],
+    [
+      "label: `Open ${electron_1.app.getName()}`",
+      "label: `打开 ${electron_1.app.getName()}`"
+    ],
+    [
+      "title: 'Confirm Quit'",
+      "title: '确认退出'"
+    ],
+    [
+      "title: 'WSL distro not found'",
+      "title: '找不到 WSL 发行版'"
+    ],
+    [
+      "message: 'Are you sure you want to quit?'",
+      "message: '确定要退出 Antigravity 吗？'"
+    ],
+    [
+      "detail: 'There may be agents or background tasks running.'",
+      "detail: '可能仍有智能体或后台任务正在运行。'"
+    ],
+    [
+      "detail: 'Antigravity opened on Windows instead.'",
+      "detail: 'Antigravity 已改为在 Windows 中打开。'"
+    ],
+    [
+      "message: `The WSL distro \"${WSL_DISTRO}\" is no longer installed.`",
+      "message: `WSL 发行版“${WSL_DISTRO}”已被卸载。`"
+    ],
+    [
+      "buttons: ['Cancel', 'Quit']",
+      "buttons: ['取消', '退出']"
+    ],
+    [
+      "showErrorBox('Binary not found', msg)",
+      "showErrorBox('找不到程序文件', msg)"
+    ],
+    [
+      "showErrorBox('WSL setup failed', msg)",
+      "showErrorBox('WSL 配置失败', msg)"
+    ],
+    [
+      "showErrorBox('Startup failed', msg)",
+      "showErrorBox('启动失败', msg)"
+    ]
+  ],
+  "dist/updater.js": [
+    [
+      "title: 'Check for Updates'",
+      "title: '检查更新'"
+    ],
+    [
+      "message: 'No updates available'",
+      "message: '已是最新版本'"
+    ],
+    [
+      "buttons: ['OK']",
+      "buttons: ['确定']"
+    ]
+  ],
+  "dist/ipcHandlers.js": [
+    [
+      "title: 'Open workspace'",
+      "title: '打开工作区'"
+    ],
+    [
+      "title: 'Open workspaces'",
+      "title: '打开多个工作区'"
+    ],
+    [
+      "title: 'Select Download Folder'",
+      "title: '选择下载文件夹'"
+    ],
+    [
+      "message: 'Folder is on the Windows filesystem'",
+      "message: '文件夹位于 Windows 文件系统中'"
+    ],
+    [
+      "showErrorBox('Cannot open folder', t.error)",
+      "showErrorBox('无法打开文件夹', t.error)"
+    ],
+    [
+      "function buildContextMenuTemplate(items, onSelect) {",
+      "const localizedContextActions = new Map([\n    [\"archive:Archive\",\"归档\"],\n    [\"copy:Copy\",\"复制\"],\n    [\"copy-agent-message:Copy\",\"复制\"],\n    [\"copy-image:Copy Image\",\"复制图片\"],\n    [\"copy-image-address:Copy Image Address\",\"复制图片地址\"],\n    [\"copy-link:Copy Link\",\"复制链接\"],\n    [\"copy-link-address:Copy Link Address\",\"复制链接地址\"],\n    [\"copy-message:Copy Message\",\"复制消息\"],\n    [\"copy-selection:Copy\",\"复制\"],\n    [\"cut:Cut\",\"剪切\"],\n    [\"delete:Delete\",\"删除\"],\n    [\"delete:Delete Permanently\",\"永久删除\"],\n    [\"edit:Edit Shortcut\",\"编辑快捷键\"],\n    [\"fork:Fork\",\"创建分支\"],\n    [\"hide:Hide\",\"隐藏\"],\n    [\"hide:Hide from Sidebar\",\"从侧栏隐藏\"],\n    [\"move-to-group:Move to Group\",\"移至分组\"],\n    [\"open-image-in-new-tab:Open Image in New Tab\",\"在新标签页中打开图片\"],\n    [\"open-in-builtin-browser:Open in Built-in Browser\",\"在内置浏览器中打开\"],\n    [\"open-in-external-browser:Open in External Browser\",\"在外部浏览器中打开\"],\n    [\"open-in-new-tab:Open in New Tab\",\"在新标签页中打开\"],\n    [\"open-in-preview:Open in Side Panel\",\"在侧边面板中打开\"],\n    [\"open-in-tab:Open in Tab\",\"在标签页中打开\"],\n    [\"open-link-in-external-browser:Open Link in External Browser\",\"在外部浏览器中打开链接\"],\n    [\"open-link-in-new-tab:Open Link in New Tab\",\"在新标签页中打开链接\"],\n    [\"paste:Paste\",\"粘贴\"],\n    [\"rename:Rename\",\"重命名\"],\n    [\"select-all:Select All\",\"全选\"],\n    [\"share:Share\",\"分享\"],\n    [\"split:Split\",\"拆分\"],\n    [\"stop:Stop\",\"停止\"],\n    [\"view-debug:View Debug\",\"查看调试信息\"],\n    [\"mark-read:Mark Read\",\"标为已读\"],\n    [\"mark-read:Mark Unread\",\"标为未读\"]\n]);\nfunction contextActionLabel(item) {\n    if (typeof item.id !== 'string' || typeof item.label !== 'string') return item.label ?? '';\n    return localizedContextActions.get(item.id + ':' + item.label) ?? item.label;\n}\nfunction buildContextMenuTemplate(items, onSelect) {"
+    ],
+    [
+      "label: item.label ?? '',\n                type: 'submenu'",
+      "label: contextActionLabel(item),\n                type: 'submenu'"
+    ],
+    [
+      "label: item.label ?? '',\n            type: item.type",
+      "label: contextActionLabel(item),\n            type: item.type"
+    ]
+  ],
+  "dist/ideInstall/wizardHtml.js": [
+    [
+      "<html lang=\"en\">",
+      "<html lang=\"zh-CN\">"
+    ],
+    [
+      "<title>Welcome to Antigravity</title>",
+      "<title>欢迎使用 Antigravity</title>"
+    ],
+    [
+      ">Welcome to the new Antigravity!<",
+      ">欢迎使用新版 Antigravity！<"
+    ],
+    [
+      ">Antigravity has been redesigned to put agents first with new capabilities. If you'd still like a code editor, you can download it as a separate app named <b>Antigravity IDE</b>.<",
+      ">新版 Antigravity 围绕智能体重新设计，加入了多项新功能。如果你还需要代码编辑器，可以单独下载 <b>Antigravity IDE</b>。<"
+    ],
+    [
+      ">Setting up…<",
+      ">正在准备…<"
+    ],
+    [
+      ">Download the Antigravity IDE<",
+      ">下载 Antigravity IDE<"
+    ],
+    [
+      ">Explore the new Antigravity<",
+      ">体验新版 Antigravity<"
+    ],
+    [
+      "alt=\"Antigravity Icon\"",
+      "alt=\"Antigravity 图标\""
+    ]
+  ],
+  "dist/deviceChooser.js": [
+    [
+      "title: 'Connect a device'",
+      "title: '连接设备'"
+    ],
+    [
+      "message: `${origin} wants to connect to a ${KIND_NOUNS[kind]}`",
+      "message: `${origin} 请求连接${KIND_NOUNS[kind]}`"
+    ],
+    [
+      "hid: 'HID device'",
+      "hid: '人机接口设备（HID）'"
+    ],
+    [
+      "usb: 'USB device'",
+      "usb: ' USB 设备'"
+    ],
+    [
+      "serial: 'serial port'",
+      "serial: '串口设备'"
+    ],
+    [
+      "? 'Select a device:'",
+      "? '请选择设备：'"
+    ],
+    [
+      ": 'No compatible devices found.'",
+      ": '未找到兼容设备。'"
+    ],
+    [
+      "buttons: [...snapshot.map(({ label }) => label), 'Cancel']",
+      "buttons: [...snapshot.map(({ label }) => label), '取消']"
+    ],
+    [
+      "d.name?.trim() || 'Unknown device'",
+      "d.name?.trim() || '未知设备'"
+    ],
+    [
+      "d.productName ?? 'Unknown device'",
+      "d.productName ?? '未知设备'"
+    ]
+  ],
+  "dist/remote/disconnectedPage.js": [
+    [
+      "<html lang=\"en\">",
+      "<html lang=\"zh-CN\">"
+    ],
+    [
+      "reconnect: 'Reconnect'",
+      "reconnect: '重新连接'"
+    ],
+    [
+      "stop: 'Stop Server'",
+      "stop: '停止服务器'"
+    ],
+    [
+      "close: 'Close'",
+      "close: '关闭'"
+    ],
+    [
+      "? 'Restarting…'",
+      "? '正在重启…'"
+    ],
+    [
+      "? 'Reconnecting…'",
+      "? '正在重新连接…'"
+    ],
+    [
+      ": 'Disconnected'",
+      ": '连接已断开'"
+    ],
+    [
+      "`Restarting the Antigravity server on ${host}…`",
+      "`正在重启 ${host} 上的 Antigravity 服务器…`"
+    ],
+    [
+      "`Reconnecting to ${host}…`",
+      "`正在重新连接到 ${host}…`"
+    ],
+    [
+      "`Disconnected from ${host}`",
+      "`已与 ${host} 断开连接`"
+    ],
+    [
+      "'This window opens it again once it has started.'",
+      "'服务器启动后，此窗口会重新连接。'"
+    ],
+    [
+      "`Its server on ${host} stopped, and its agents with it.`",
+      "`${host} 上的服务器及其智能体均已停止。`"
+    ],
+    [
+      "`Agents keep running on ${host}.`",
+      "`智能体仍在 ${host} 上运行。`"
+    ],
+    [
+      "`Its agents on ${host} stopped with it.`",
+      "`${host} 上的智能体已随服务器一起停止。`"
+    ],
+    [
+      "`Agents keep running on ${host} unless its server stopped.`",
+      "`只要 ${host} 上的服务器仍在运行，智能体就会继续工作。`"
+    ]
+  ],
+  "dist/provisionSplash.js": [
+    [
+      "<div>Setting up WSL: ${escapeHtml(distro)}</div>",
+      "<div>正在配置 WSL 发行版 ${escapeHtml(distro)}</div>"
+    ]
+  ],
+  "dist/wsl.js": [
+    [
+      "onStatus?.('Downloading the Antigravity binary\\u2026')",
+      "onStatus?.('正在下载 Antigravity 程序…')"
+    ],
+    [
+      "onStatus?.(`Installing into ${distro}\\u2026`)",
+      "onStatus?.(`正在安装到 ${distro}…`)"
+    ],
+    [
+      "error: `This location cannot be opened in WSL: ${winPath}`",
+      "error: `无法在 WSL 中打开此路径：${winPath}`"
+    ],
+    [
+      "error: `This folder belongs to the WSL distro \"${unc[1]}\", but this window is connected to \"${distro}\".`",
+      "error: `此文件夹属于 WSL 发行版“${unc[1]}”，当前窗口连接到的是“${distro}”。`"
+    ],
+    [
+      "warning: 'This folder is on the Windows filesystem. Accessing it from WSL (via /mnt) can be slow — for best performance keep projects inside the WSL filesystem.'",
+      "warning: '此文件夹位于 Windows 文件系统中。WSL 通过 /mnt 访问它可能较慢，将项目存放在 WSL 文件系统中通常更快。'"
+    ]
+  ],
+  "dist/remote/sshPrompts.js": [
+    [
+      ">Cancel</button>",
+      ">取消</button>"
+    ],
+    [
+      ">Continue</button>",
+      ">继续</button>"
+    ],
+    [
+      ">That's too long.</div>",
+      ">输入内容过长。</div>"
+    ],
+    [
+      ">Asked again: your last answer may not have worked.</div>",
+      ">需要再次输入，上一次的回答可能未被接受。</div>"
+    ],
+    [
+      ">Connecting to <span",
+      ">正在连接到 <span"
+    ],
+    [
+      "buttons: confirm ? ['Yes', 'No'] : ['Cancel']",
+      "buttons: confirm ? ['是', '否'] : ['取消']"
+    ]
+  ]
+}

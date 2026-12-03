@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary & backup files
+.agy-zh-*
+*.asar
+*.bak
+*.log
+operation.lock
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
