@@ -1,7 +1,7 @@
 # Antigravity-zh-CN
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?logo=windows)](https://github.com)
-[![Antigravity](https://img.shields.io/badge/Antigravity-2.36.0%20%7C%202.37.0%20%7C%202.38.0-4285F4)](https://github.com)
+[![Antigravity](https://img.shields.io/badge/Antigravity-2.36.0%20~%202.39.0-4285F4)](https://github.com)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](./third-party/LICENSE)
 
@@ -15,7 +15,7 @@
 
 - **离线运行、零外部依赖**：仅需 Python 3.9+（标准库实现，无需安装任何第三方依赖包），词库、兼容指纹与脚本全部内置。
 - **全面覆盖界面与二级设置**：
-  - 内置 **5,602 条** 词库（社区基础词库 + 本项目针对 2.36～2.38 的补充词库）。
+  - 内置 **5,673 条** 词库（社区基础词库 + 本项目针对 2.36～2.39 的补充词库）。
   - 覆盖主界面、侧边栏、一级与二级设置页面、下拉选择框与弹出选项、模态框/对话框、右键菜单、托盘菜单、Tooltip 提示、插件/自动化/权限/快捷键等子界面。
 - **严防误译**：内置严格的 `privateContent` 保护区域，自动跳过对话消息、代码编辑器、终端、文件名、项目名、分支名、模型名、SSH 主机名、环境变量值与用户输入框内容。
 - **安全校验与无损还原**：
@@ -33,6 +33,7 @@
 | Windows x64 | `2.36.0` | 已验证 |
 | Windows x64 | `2.37.0` | 已验证 |
 | Windows x64 | `2.38.0` | 已验证 |
+| Windows x64 | `2.39.0` | 已验证 |
 
 > 说明：工具通过 `compatibility.json` 校验版本及文件指纹。如官方发布新版本且模块指纹变化，安装器会自动跳过写入以保护应用正常启动。
 

@@ -58,5 +58,25 @@
       "dist/wsl.js": "c59ddeb4c49314a4f51d7bbabad63c7576eafc59b4b5abbc4e051d466adaaf28"
     },
     "frontend": "5c455c02c5337713c3985d452f9b6bf7a476c07af6baf57f826097d41ea4dbd3"
+  },
+  {
+    "version": "2.39.0",
+    "shell": {
+      "dist/constants.js": "ee9da33d96471f609ac2c37af736d1dbbedb44f862e23513eee8dfaf7b02f165",
+      "dist/deviceChooser.js": "2a1ea396868055a9024201e9702fddfd65805cd12230520d67dabb0e110cf113",
+      "dist/ideInstall/wizardHtml.js": "5eff5a777d5cfc26877ee1ea7889310c2afe0aa66d596f87f9bdc57ed41264b9",
+      "dist/ipcHandlers.js": "f83c6ea1269f91eb33e6ee14e68bc7f215c69faf680756ce61d46458da3ab7f5",
+      "dist/main.js": "c0b6d617955c0c8d82649f5beb64b28f9fbed77ceae4cf82a85774bc30a752b1",
+      "dist/menu.js": "724dc8d6363560785a779a32d1347422fb141b1c06f9af9ed7cbe5e97370af4d",
+      "dist/preload.js": "6edfb708539bc6fcf06ac5547b4639fde69a34cd4685bb84e1ff754b7e307774",
+      "dist/provisionSplash.js": "737f40f02130440a9ec9a3fed83c2e62290029aece6d0ad558136fa510c45f35",
+      "dist/remote/disconnectedPage.js": "b0548d60be0447b16a075d2dfa60352bb400cb0705119f68ebf9554c7289cdaf",
+      "dist/remote/sshPrompts.js": "4ec996aab572a3c68fed5ca23f46eaf7b99c511bd662d4a0eb320bc150a3c848",
+      "dist/tray.js": "24454b511684dc98e141c2ad47ce843515dde13c902eb60b438d0f598ee19c4e",
+      "dist/updater.js": "6f8dbba51f45894e06903f9a030ff6c292df6563573750fc1f777bed4238a429",
+      "dist/utils.js": "91d76c78d42efe3d35e6e4597086ea6bbc2a164e72139514c19ef2b0a068fd3f",
+      "dist/wsl.js": "c59ddeb4c49314a4f51d7bbabad63c7576eafc59b4b5abbc4e051d466adaaf28"
+    },
+    "frontend": "e7d4992fa2388334a410049d29fc81c5bde46bfb22c9da3bbec53568c87b51a0"
   }
 ]

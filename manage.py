@@ -176,8 +176,10 @@ def build(original, app):
     for name, pairs in rules.items():
         data = archive.get(name).decode()
         for old, new in pairs:
-            require(data.count(old) == 1, f'原生菜单文字已变化 {name} / {old[:55]}')
-            data = data.replace(old, new, 1)
+            candidates = old if isinstance(old, list) else [old]
+            matched = [c for c in candidates if data.count(c) == 1]
+            require(len(matched) == 1, f'原生菜单文字已变化 {name} / {candidates[0][:55]}')
+            data = data.replace(matched[0], new, 1)
         changes[name] = data.encode()
     return archive.with_changes(changes), len(words)
 
