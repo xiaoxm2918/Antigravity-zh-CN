@@ -1,7 +1,7 @@
 // Appended to the Hub preload. The installer embeds the local JSON dictionary.
 ;(() => {
   'use strict';
-  if (window.top !== window || location.protocol !== 'https:' ||
+  if (window.top !== window || (location.protocol !== 'https:' && location.protocol !== 'http:') ||
       location.hostname !== '127.0.0.1' || !location.port) return;
 
   const dictionary = __ANTIGRAVITY_DICTIONARY_JSON__;
