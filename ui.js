@@ -91,7 +91,15 @@
       builtin-browser-reload browser-clear-data-confirm browser-clear-data-cancel browser-clear-data-button
       browser-error-retry-button browser-error-open-external-button webview-downloads-empty
       settings-search-input new-tab-search-input project-selector-search file-tree-filter-input
-      rename-conversation-input sidebar-navigation-items title-menu-bar home-greeting`)
+      rename-conversation-input sidebar-navigation-items title-menu-bar home-greeting
+      advanced-settings-notice settings-import-section settings-title-bar-text settings-account-refresh-button
+      home-migrate-card customizations-add-button customizations-add-menu customizations-environment-menu
+      customizations-environment-switcher customizations-loading-state customizations-offline-state
+      live-browser-point-to-prompt-notice markdown-table-modal model-selector-edit-custom-model
+      model-selector-header-refresh permission-mcp-server-header permission-tool-summary
+      plugin-hooks-caution-list post-onboarding-terms-continue queued-messages-title select-plan-refresh
+      upload-limit-modal-dismiss upload-limit-modal-drive-cta fg-stage-exit-split-button
+      file-viewer-reconnecting-banner`)
   ].join(',');
 
   // These exact captions also occur on ordinary, unlabelled primary/secondary buttons.
