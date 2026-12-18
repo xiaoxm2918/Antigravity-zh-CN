@@ -1,7 +1,7 @@
 # Antigravity-zh-CN
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?logo=windows)](https://github.com)
-[![Antigravity](https://img.shields.io/badge/Antigravity-2.36.0%20~%202.41.1-4285F4)](https://github.com)
+[![Antigravity](https://img.shields.io/badge/Antigravity-2.36.0%20~%202.41.3-4285F4)](https://github.com)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](./third-party/LICENSE)
 
@@ -36,6 +36,7 @@
 | Windows x64 | `2.39.0` | 已验证 |
 | Windows x64 | `2.40.0` | 已验证 |
 | Windows x64 | `2.41.1` | 已验证 |
+| Windows x64 | `2.41.3` | 已验证 |
 
 > 说明：工具通过 `compatibility.json` 校验版本及文件指纹。如官方发布新版本且模块指纹变化，安装器会自动跳过写入以保护应用正常启动。
 
