@@ -32,7 +32,9 @@
       settings-nav-item-Account ask-question-option ask-question-header-text
       coordinator-name-input sidebar-agent-hover-card-title webview-prompt-message
       ssh-host-label ssh-connect-host-option ssh-config-file-name voice-settings-mic
-      webview-device-chooser-option`)
+      webview-device-chooser-option rc-pairing-code permission-upload-file-path
+      permission-upload-file-label computer-app-policy-path computer-app-policy-signer
+      configure-branches-folder-label`)
   ].join(',');
 
   // Known first-party controls, settings surfaces, dialogs, menus, and dropdown popups.
@@ -99,7 +101,16 @@
       model-selector-header-refresh permission-mcp-server-header permission-tool-summary
       plugin-hooks-caution-list post-onboarding-terms-continue queued-messages-title select-plan-refresh
       upload-limit-modal-dismiss upload-limit-modal-drive-cta fg-stage-exit-split-button
-      file-viewer-reconnecting-banner`)
+      file-viewer-reconnecting-banner add-custom-mcp-server-button chat-automation-card
+      computer-browser-use-prompt configure-branches-dialog configure-branches-trigger
+      context-usage-popover custom-mcp-server-form customization-needs-review-badge
+      dictation-native-audio-prompt dictation-settings-native-audio environment-selector-menu
+      environment-selector-trigger file-tree-paused-notice inline-card-recommended-badge
+      mcp-elicitation-decline-button mcp-elicitation-submit-button media-modal-side-panel
+      media-zoom-controls plugin-auto-updates-row plugin-card-update-button plugin-detail-update-button
+      plugin-updates-popover plugin-updates-trigger rc-pairing-modal rc-settings-pair-device-row
+      rc-status-pill rc-status-popover read-file-media-inline-resume revert-prefork-note
+      webview-picked-element-actions`)
   ].join(',');
 
   // These exact captions also occur on ordinary, unlabelled primary/secondary buttons.
