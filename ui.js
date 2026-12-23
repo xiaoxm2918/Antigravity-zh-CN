@@ -110,7 +110,18 @@
       media-zoom-controls plugin-auto-updates-row plugin-card-update-button plugin-detail-update-button
       plugin-updates-popover plugin-updates-trigger rc-pairing-modal rc-settings-pair-device-row
       rc-status-pill rc-status-popover read-file-media-inline-resume revert-prefork-note
-      webview-picked-element-actions`)
+      webview-picked-element-actions add-marketplace-advanced add-marketplace-error
+      add-marketplace-fetch add-marketplace-preview add-marketplace-submit auto-locale-butter-bar
+      chat-composer-queue-message chat-composer-split-send confirm-archive-conversation
+      holiday-hat-card inline-audio-player inline-video-player instance-selector-paired-devices
+      local-machine-bridge-settings-row manage-marketplace-row-default manage-marketplaces-done
+      manage-marketplaces-retry marketplace-switcher marketplace-switcher-add
+      marketplace-switcher-manage marketplace-switcher-menu marketplace-unsynced
+      pdf-viewer-load-error pdf-viewer-loading pdf-viewer-retry response-language-section
+      running-action-bar running-selection-clear running-stop-all settings-fullscreen-breadcrumbs
+      settings-import-cancel settings-import-chat-info settings-import-done
+      settings-import-tools-expand settings-memory-manage-button settings-memory-manage-row
+      settings-memory-toggle-row sidebar-notification-badge-color-setting-row`)
   ].join(',');
 
   // These exact captions also occur on ordinary, unlabelled primary/secondary buttons.
